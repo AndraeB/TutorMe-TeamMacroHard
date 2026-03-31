@@ -27,14 +27,6 @@ Clone this repository and import into Android Studio
 
 git clone git@github.com:macewanCS/w24MacroHard.git
 
-## CHANGE LOG
-
-*Updating*
-
-## BUGS
-
-*Updating*
-
 ## CONTRIBUTE
 1. Fork it
 2. Create your feature branch (git checkout -b my-new-feature)
